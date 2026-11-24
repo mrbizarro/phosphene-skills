@@ -39,4 +39,4 @@ Phosphene (the app) runs the models on your own hardware. It may check for updat
 
 ## Source and licence
 
-MIT. Plugin source: https://github.com/mrbizarro/phosphene-skills. The skill in this repo also installs on its own with `npx skills add mrbizarro/phosphene-skills`.
+MIT. Plugin source: https://github.com/mrbizarro/phosphene-skills.
