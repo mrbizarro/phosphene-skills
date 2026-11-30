@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "phosphene": {
+      "command": "python3",
+      "args": [
+        "-c",
+        "import glob,json,os,sys;h=os.path.expanduser('~');c=([os.path.expanduser(os.environ['PHOSPHENE_AGENTS_DIR'])] if os.environ.get('PHOSPHENE_AGENTS_DIR') else [])+[os.path.join(h,'Library/Application Support/Phosphene/app/current/agents')]+sorted(glob.glob(os.path.join(h,'Library/Application Support/Phosphene/app/v*/agents')),reverse=True)+[os.path.join(h,'pinokio/api',n,'agents') for n in ('phosphene.git','phosphene','Phosphene')]+sorted(glob.glob(os.path.join(h,'pinokio/api/*phosphene*/agents')));d=next((x for x in c if os.path.isfile(os.path.join(x,'phosphene_mcp.py'))),None);(sys.path.insert(0,d),__import__('phosphene_mcp').serve()) if d else sys.exit('Phosphene is not installed on this Mac. Get the free Apple Silicon app at https://phosphene.video/ and reopen this agent.')"
+      ]
+    }
+  }
+}

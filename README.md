@@ -1,25 +1,39 @@
-# Phosphene agent skill
+# Phosphene agent skill & plugins
 
-Phosphene is a free, open-source Mac app for making AI videos, pictures, speech and songs offline. Run LTX-2.5 and MiniMax H3 (Hailuo) locally on Apple Silicon: text-to-video and image-to-video with sound, lip-sync, character LoRA training. Mac app or Pinokio. No cloud, no API key, no NVIDIA GPU. Works with Claude Code, Codex and any MCP agent.
+Phosphene is a free, open-source Mac app for making AI videos (with synchronized sound), images, speech, music, and video edits offline on Apple Silicon. Run LTX-2.5, Hailuo H3, Ming-Image 0.2 Design, FLUX 3 Klein, and P-H3-Image locally — no cloud, no API key, no NVIDIA GPU.
+
+Works with **Google Antigravity**, **Claude Code**, **Codex**, **Cursor**, **Gemini CLI**, and any MCP agent.
+
+## Quick install (all coding agents via `skills.sh`)
 
 ```bash
 npx skills add mrbizarro/phosphene-skills
 ```
 
-The skill teaches an agent (Claude Code, Codex and others) to drive a running Phosphene studio through its local CLI and MCP server. Phosphene itself: https://github.com/mrbizarro/Phosphene
+Installs the `/phosphene` skill into `~/.agents/skills/phosphene/` so Antigravity, Claude Code, Codex, Cursor, and Gemini CLI can drive your local Phosphene studio automatically.
+
+Phosphene app (free, MIT): https://github.com/mrbizarro/Phosphene · https://phosphene.video/
+
+## Google Antigravity plugin (skill + 10 local MCP tools)
+
+Includes the `/phosphene` skill and auto-wired local MCP server (`plugins/phosphene-antigravity/`, validated with `agy plugin validate --strict`):
+
+```bash
+agy plugin install https://github.com/mrbizarro/phosphene-skills/tree/main/plugins/phosphene-antigravity
+```
 
 **Will it run on your Mac?** [phosphene.video/mac-requirements](https://phosphene.video/mac-requirements/?utm_source=github&utm_medium=phosphene-skills) shows what each memory size can make and how long a clip takes.
 
 ## Claude Code plugin
 
-The same skill, plus the MCP server wired up for you, installs as a plugin (needs Phosphene installed on the Mac):
+The same skill, plus the MCP server wired up for you (needs Phosphene installed on your Mac):
 
 ```
 /plugin marketplace add mrbizarro/phosphene-skills
 /plugin install phosphene@phosphene-skills
 ```
 
-Source in `plugins/phosphene/`. Privacy: everything runs on your Mac and nothing is sent anywhere (see the plugin README).
+Source in `plugins/phosphene/`. Privacy: everything runs locally on `127.0.0.1` and nothing is sent anywhere.
 
 ## Other local agents
 
@@ -30,12 +44,11 @@ Source in `plugins/phosphene/`. Privacy: everything runs on your Mac and nothing
 
 ## Where to find Phosphene
 
-Checked on 9 November 2026.
-
 Live now:
 - [skills.sh](https://www.skills.sh/mrbizarro/phosphene-skills/phosphene): install with `npx skills add mrbizarro/phosphene-skills`.
-- [awesome-mlx](https://github.com/antranapp/awesome-mlx#demo): Phosphene is listed; [PR #59](https://github.com/antranapp/awesome-mlx/pull/59) is merged.
+- [awesome-mlx](https://github.com/antranapp/awesome-mlx#demo): Phosphene is listed ([PR #59](https://github.com/antranapp/awesome-mlx/pull/59)).
+- Google Antigravity plugin bundle: `plugins/phosphene-antigravity/` (ready for Marketplace submission).
 
-Submitted, awaiting review (coming soon only if accepted; no launch date promised):
-- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers/pull/18931): coming soon, PR #18931 is open.
-- [awesome-mlx by raullenchai](https://github.com/raullenchai/awesome-mlx/issues/44): coming soon, request #44 is open.
+Submitted, awaiting review:
+- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers/pull/18931)
+- [awesome-mlx by raullenchai](https://github.com/raullenchai/awesome-mlx/issues/44)

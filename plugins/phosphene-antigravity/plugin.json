@@ -1,0 +1,18 @@
+{
+  "name": "phosphene",
+  "displayName": "Phosphene",
+  "version": "1.2.0",
+  "description": "Generate AI video (with sound), images, speech, music, and video edits offline on your Apple Silicon Mac using Phosphene.",
+  "logo": "assets/icon.png",
+  "author": {
+    "name": "Mr Bizarro",
+    "url": "https://phosphene.video/"
+  },
+  "homepage": "https://phosphene.video/",
+  "repository": "https://github.com/mrbizarro/phosphene-skills",
+  "suggestedPrompts": [
+    "Check my local Phosphene status and which video and image models are ready on this Mac",
+    "Generate a 5-second local AI video clip with sound of a rainy Tokyo alley at night and save it to ./clips",
+    "Create two 16:9 poster images locally with Phosphene and copy them into my workspace"
+  ]
+}
