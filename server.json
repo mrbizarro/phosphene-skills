@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mrbizarro/phosphene",
+  "title": "Phosphene Local Apple Silicon AI Studio",
+  "description": "Offline macOS AI video, image, speech, music, and timeline MCP server on Apple Silicon (Apple MLX).",
+  "version": "1.2.0",
+  "websiteUrl": "https://phosphene.video",
+  "repository": {
+    "url": "https://github.com/mrbizarro/Phosphene",
+    "source": "github"
+  }
+}
