@@ -6,7 +6,7 @@ This plugin connects Claude to the Phosphene you already run on your Mac. Ask fo
 
 ## What you need
 
-- A Mac with Apple Silicon (video and songs from 16 GB of memory).
+- A Mac with Apple Silicon (8 GB to 512 GB unified memory: LTX-2.5 3s video & Ideogram 4.6 Dev from 8 GB; longer video, lip-sync, Hailuo H3, speech and songs from 16 GB).
 - Phosphene installed and open: the Mac app, or Pinokio. Free: https://phosphene.video/
 - Python 3 (already on every Mac).
 

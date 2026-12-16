@@ -1,6 +1,6 @@
 ---
 name: phosphene
-description: Make AI video (with sound), images, speech, music, and video edits locally on Apple Silicon Macs with Phosphene (free, open source). Use when the user wants to generate text-to-video or image-to-video (LTX-2.5, Hailuo H3), still images (Ming-Image 0.2 Design, FLUX 3 Klein, P-H3-Image), spoken lines, songs, or check, wait for, and fetch Phosphene renders offline on their own Mac.
+description: Make AI video (with sound), images, speech, music, and video edits locally on Apple Silicon Macs (8 GB to 512 GB unified memory) with Phosphene (free, open source). Use when the user wants to generate text-to-video or image-to-video (LTX-2.5, Hailuo H3), still images (Ideogram 4.6 Dev, Ming-Image 0.2 Design, FLUX 3 Klein, P-H3-Image), spoken lines, songs, or check, wait for, and fetch Phosphene renders offline on their own Mac.
 ---
 
 # Phosphene: local AI video, pictures, speech and music on a Mac
@@ -40,7 +40,7 @@ When connected via MCP (built into the Phosphene plugin, or via `python3 "$PHOSP
 
 - `phosphene_status` — check whether Phosphene is running, Free or Pro, installed engines, and limits
 - `phosphene_make_video` — queue a text-to-video or image-to-video clip with synchronized sound (`ltx` or `h3`)
-- `phosphene_make_image` — queue still images using the active image engine (Ming-Image 0.2 Design, FLUX 3 Klein, P-H3-Image)
+- `phosphene_make_image` — queue still images using the active image engine (Ideogram 4.6 Dev, Ming-Image 0.2 Design, FLUX 3 Klein, P-H3-Image)
 - `phosphene_make_speech` — text to speech (WAV)
 - `phosphene_make_music` — song with lyrics or instrumental
 - `phosphene_open_cut` — hand a finished multi-clip edit (cut spec JSON) to Phosphene's Editor
@@ -75,8 +75,8 @@ Add `--json` for machine-readable output. Exit codes: `0` ok, `1` studio refused
 
 - Describe the shot and the sound together: what we see, how the camera moves, then `Sound: ...`. Video models here generate synchronized audio with the picture.
 - Keep each clip to one clear visual idea (5–10 seconds per render; chain clips or use `open-cut` for longer films).
-- For images with text, put exact words in quotes — Ming-Image 0.2 Design and P-H3-Image render quoted typography cleanly.
+- For images with text, put exact words in quotes — Ideogram 4.6 Dev, Ming-Image 0.2 Design, and P-H3-Image render quoted typography cleanly.
 
 ## Hardware & capabilities
 
-Everything runs locally on Apple Silicon unified memory: video, songs, and Hailuo H3 from 16 GB; character training from 24 GB; fastest render times on 36–512 GB Pro/Max/Ultra Macs. Always run `phosphene status` first to see what this Mac supports. Free covers every feature; optional Pro adds faster render modes and iPhone Remote.
+Everything runs locally on Apple Silicon unified memory (8 GB to 512 GB): 8 GB Macs run Free offline LTX-2.5 video (640×384 up to 3 s) and Ideogram 4.6 Dev (1024×1024); 16 GB+ unlocks longer LTX-2.5 clips (up to 15 s) & lip-sync (15 s), songs, speech, and Hailuo H3; character training starts from 24 GB; fastest render times on 36–512 GB Pro/Max/Ultra Macs (live 5,000-Mac benchmarks: https://phosphene.video/benchmarks/). Always run `phosphene status` first to see what this Mac supports. Free covers every feature on 8 GB and core workflows on 16 GB+; optional Pro adds faster render modes (from 16 GB) and iPhone Remote.

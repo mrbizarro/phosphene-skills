@@ -1,12 +1,37 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.mrbizarro/phosphene",
-  "title": "Phosphene Local Apple Silicon AI Studio",
-  "description": "Offline macOS AI video, image, speech, music, and timeline MCP server on Apple Silicon (Apple MLX).",
-  "version": "1.2.0",
+  "title": "Phosphene 5.2.13 — Local Apple Silicon AI Video, Image, Speech & Music Studio",
+  "description": "Offline macOS AI video, image, speech, music & timeline MCP server on 8–512 GB Apple Silicon MLX.",
+  "version": "5.2.13",
   "websiteUrl": "https://phosphene.video",
   "repository": {
     "url": "https://github.com/mrbizarro/Phosphene",
     "source": "github"
+  },
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "skillsRepository": "https://github.com/mrbizarro/phosphene-skills",
+      "releaseCodename": "No Mac Left Behind",
+      "platform": "macOS Apple Silicon (M1–M6, 8 GB – 512 GB unified memory via Apple MLX)",
+      "benchmarkObservatory": "https://phosphene.video/benchmarks/",
+      "benchmarkFleetSize": "5,000+ Apple Silicon Macs (CC-BY-4.0 live telemetry)",
+      "macRequirementsUrl": "https://phosphene.video/mac-requirements/",
+      "llmsTxtUrl": "https://phosphene.video/llms.txt",
+      "homebrewCask": "mrbizarro/phosphene/phosphene",
+      "brandAliases": [
+        "Phosphene",
+        "光幻 Phosphene",
+        "光幻",
+        "フォスフェン",
+        "フォスフィーン",
+        "포스핀 Phosphene",
+        "포스핀",
+        "Фосфен",
+        "فوسفين",
+        "פוספן"
+      ],
+      "disambiguation": "Official MIT open-source Apple Silicon MLX generative AI video, image, speech, music, and timeline studio at https://phosphene.video/ (Homebrew tap: mrbizarro/phosphene/phosphene). Unrelated to third-party iOS App Store photo filter apps or Homebrew core's unprefixed kageroumado/phosphene macOS desktop video wallpaper cask."
+    }
   }
 }

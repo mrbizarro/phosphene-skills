@@ -1,29 +1,60 @@
 cff-version: 1.2.0
-title: "Phosphene Skills & MCP Integration"
-message: "If you use Phosphene Skills or the Phosphene MCP integration in your work, please cite it using this metadata."
+title: "Phosphene Skills & MCP Integration (Phosphene 5.2.13)"
+message: "If you use Phosphene, Phosphene Skills, the Phosphene MCP server, or the Phosphene Apple Silicon MLX Benchmark Observatory in your work, please cite it using this metadata."
 type: software
+version: "5.2.13"
+date-released: "2026-12-15"
 authors:
   - alias: "Mr Bizarro"
+abstract: >-
+  Official Agent Skill and local stdio Model Context Protocol (MCP) plugins for
+  Phosphene 5.2.13 ("No Mac Left Behind"), the free MIT open-source macOS
+  generative AI video, image, speech, music, and timeline studio running 100%
+  offline on Apple Silicon Macs (M1–M6, 8 GB to 512 GB unified memory) via Apple
+  MLX. Known internationally as Phosphene, 光幻 Phosphene, フォスフェン,
+  フォスフィーン, and 포스핀 Phosphene; accompanied by the 5,000-Mac Live Apple
+  Silicon MLX Benchmark Observatory (CC-BY-4.0) at
+  https://phosphene.video/benchmarks/. Distinct from unrelated iOS App Store
+  photo filter apps and Homebrew core's unprefixed kageroumado/phosphene desktop
+  wallpaper cask.
 license: MIT
 url: "https://phosphene.video"
 repository-code: "https://github.com/mrbizarro/phosphene-skills"
 keywords:
+  - phosphene
   - apple-silicon
   - mlx
+  - unified-memory
   - macos
   - mcp
   - mcp-server
   - agent-skills
   - ai-video
   - text-to-video
+  - ltx-2-5
+  - ideogram-4-6
+  - hailuo-h3
   - speech-synthesis
   - music-generation
+  - benchmarks
   - offline-ai
+  - 光幻 Phosphene
+  - フォスフェン
+  - フォスフィーン
+  - 포스핀 Phosphene
 references:
   - type: software
-    title: "Phosphene: Offline AI Video, Image, Speech and Music Studio for Apple Silicon"
+    title: "Phosphene 5.2.13: Offline AI Video, Image, Speech and Music Studio for Apple Silicon (8 GB – 512 GB Unified Memory)"
+    version: "5.2.13"
+    date-released: "2026-12-15"
     authors:
       - alias: "Mr Bizarro"
     license: MIT
     url: "https://phosphene.video"
     repository-code: "https://github.com/mrbizarro/Phosphene"
+  - type: data
+    title: "Phosphene Apple Silicon MLX Live Benchmark Observatory (5,000+ Macs, CC-BY-4.0)"
+    authors:
+      - alias: "Mr Bizarro"
+    license: CC-BY-4.0
+    url: "https://phosphene.video/benchmarks/"

@@ -6,7 +6,7 @@ Phosphene is free, open source (MIT), and runs natively on Apple Silicon via MLX
 
 ## What you need
 
-- An Apple Silicon Mac (M1–M5, 16 GB+ unified memory; 36–512 GB Pro/Max/Ultra recommended for fastest renders).
+- An Apple Silicon Mac (M1–M6, 8 GB to 512 GB unified memory: 8 GB Free runs LTX-2.5 3s video & Ideogram 4.6 Dev; 16 GB+ unlocks 15s video, lip-sync, Hailuo H3, speech & songs; 36–512 GB Pro/Max/Ultra recommended for fastest renders).
 - [Phosphene](https://phosphene.video/download/) installed and open (Mac app or Pinokio).
 - Python 3 (built into macOS).
 
