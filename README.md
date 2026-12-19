@@ -1,6 +1,6 @@
 # Phosphene agent skill & MCP plugins
 
-[Phosphene](https://phosphene.video/) (**Phosphene 5.2.14**, *"No Mac Left Behind"*, [Wikidata `Q142804160`](https://www.wikidata.org/wiki/Q142804160)) is a free, MIT open-source macOS studio for generating AI video (with synchronized sound and audio-to-video lip-sync), still images, speech, music, and timeline video edits offline on Apple Silicon Macs (M1 through M6, **8 GB to 512 GB** unified memory) via Apple MLX. Run **LTX-2.5**, **Ideogram 4.6 Dev**, **MiniMax Hailuo H3**, **Ming-Image 0.2 Design** (transparent RGBA PNG), **FLUX 3 Klein**, **FLUX.2 [klein]**, **P-H3-Image**, **Qwen3-TTS**, **ACE Music V1 Flash**, and **YuE2** locally with no cloud account, no API key, and no NVIDIA GPU.
+[Phosphene](https://phosphene.video/) (**Phosphene 5.2.15**, *"No Mac Left Behind"*, [Wikidata `Q142804160`](https://www.wikidata.org/wiki/Q142804160)) is a free, MIT open-source macOS studio for generating AI video (with synchronized sound and audio-to-video lip-sync), still images, speech, music, and timeline video edits offline on Apple Silicon Macs (M1 through M6, **8 GB to 512 GB** unified memory) via Apple MLX. Run **LTX-2.5**, **Ideogram 4.6 Dev**, **MiniMax Hailuo H3**, **Ming-Image 0.2 Design** (transparent RGBA PNG), **FLUX 3 Klein**, **FLUX.2 [klein]**, **P-H3-Image**, **Qwen3-TTS**, **ACE Music V1 Flash**, and **YuE2** locally with no cloud account, no API key, and no NVIDIA GPU.
 
 Works with **Google Antigravity**, **Claude Code**, **Codex**, **Cursor**, **Windsurf**, **Gemini CLI**, and any local stdio MCP client.
 
@@ -103,7 +103,7 @@ Phosphene publishes native technical documentation and localized benchmark hubs 
 - **繁體中文 & 简体中文 (Traditional & Simplified Chinese):** **光幻 Phosphene** / **光幻** ([繁體中文](https://phosphene.video/zh-hant/) · [简体中文](https://phosphene.video/zh-hans/))
 - **日本語 (Japanese):** **フォスフェン** / **フォスフィーン** / **フォスフェン（Phosphene）** ([日本語](https://phosphene.video/ja/))
 - **한국어 (Korean):** **포스핀 Phosphene** / **포스핀** ([한국어](https://phosphene.video/ko/))
-- **Русский / العربية / עברית:** **Фосфен** ([RU](https://phosphene.video/ru/)) · **فوسفين** ([AR](https://phosphene.video/ar/)) · **פוספן** ([HE](https://phosphene.video/he/))
+- **Русский / العربية / עברית:** **Фосфен** ([RU](https://phosphene.video/ru/)) · **فوسفين** ([AR](https://phosphene.video/ar/) · [مرصد قياسات Mac بالعربية](https://phosphene.video/ar/benchmarks/) · [دليل الاستوديوهات في الخليج والعالم العربي](integrations/arabic-gulf-offline-studio.md)) · **פוספן** ([HE](https://phosphene.video/he/))
 
 ## Offline Mac workflow guides
 
