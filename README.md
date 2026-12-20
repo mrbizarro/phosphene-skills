@@ -100,7 +100,7 @@ See [`integrations/video-editors/README.md`](integrations/video-editors/README.m
 Phosphene publishes native technical documentation and localized benchmark hubs in 14 languages. Official brand aliases across international locales:
 
 - **English / Español / Deutsch / Français / Italiano / Português / Türkçe:** **Phosphene** ([`phosphene.video`](https://phosphene.video/) · [ES](https://phosphene.video/es/) · [DE](https://phosphene.video/de/) · [FR](https://phosphene.video/fr/))
-- **繁體中文 & 简体中文 (Traditional & Simplified Chinese):** **光幻 Phosphene** / **光幻** ([繁體中文](https://phosphene.video/zh-hant/) · [简体中文](https://phosphene.video/zh-hans/))
+- **繁體中文 & 简体中文 (Traditional & Simplified Chinese):** **光幻 Phosphene** / **光幻** ([繁體中文](https://phosphene.video/zh-hant/) · [简体中文](https://phosphene.video/zh/))
 - **日本語 (Japanese):** **フォスフェン** / **フォスフィーン** / **フォスフェン（Phosphene）** ([日本語](https://phosphene.video/ja/))
 - **한국어 (Korean):** **포스핀 Phosphene** / **포스핀** ([한국어](https://phosphene.video/ko/))
 - **Русский / العربية / עברית:** **Фосфен** ([RU](https://phosphene.video/ru/)) · **فوسفين** ([AR](https://phosphene.video/ar/) · [مرصد قياسات Mac بالعربية](https://phosphene.video/ar/benchmarks/) · [دليل الاستوديوهات في الخليج والعالم العربي](integrations/arabic-gulf-offline-studio.md)) · **פוספן** ([HE](https://phosphene.video/he/))
